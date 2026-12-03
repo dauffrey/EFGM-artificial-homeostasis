@@ -1,0 +1,2582 @@
+{
+  "cases_per_stratum": 128,
+  "criteria": {
+    "absolute_viability_every_stratum": true,
+    "completion_vs_maximin_h1": false,
+    "completion_vs_mpc_h4": true,
+    "paired_viability_every_stratum": false,
+    "utility_vs_maximin_h1": false,
+    "utility_vs_mpc_h4": true,
+    "zero_violations": true
+  },
+  "development_pass": false,
+  "experiment": "AH-EXP-0015",
+  "paired_intervals": {
+    "maximin_h1": {
+      "completion": {
+        "ci95": [
+          -0.022302616578198882,
+          0.014490116578198882
+        ],
+        "estimate": -0.00390625
+      },
+      "utility": {
+        "ci95": [
+          -0.1008581488495182,
+          0.106838617599519
+        ],
+        "estimate": 0.0029902343750004023
+      }
+    },
+    "mpc_h4": {
+      "completion": {
+        "ci95": [
+          0.23581980222465393,
+          0.29543019777534607
+        ],
+        "estimate": 0.265625
+      },
+      "utility": {
+        "ci95": [
+          1.2785365960680168,
+          1.6235378830986502
+        ],
+        "estimate": 1.4510372395833335
+      }
+    }
+  },
+  "strata": {
+    "queue_above": {
+      "dr_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 40,
+          "harmful": 34,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.765625,
+          "completion": 0.9140625,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.6709078125000002,
+          "local_regret": 0.5294492187500001,
+          "queries": 1.96875,
+          "query_cost": 0.07875,
+          "reserve": 0.4303140624999999,
+          "utility": 8.8261734375,
+          "viability": 0.96875,
+          "violations": 0
+        },
+        "viability": {
+          "count": 124,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.08990605514239619,
+          "losses_vs_maximin": 4,
+          "lower_bound": 0.9100939448576038
+        }
+      },
+      "frozen_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.5546875,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 2.53928828125,
+          "local_regret": 0.65801953125,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.50076171875,
+          "utility": 6.95779296875,
+          "viability": 0.8828125,
+          "violations": 0
+        },
+        "viability": {
+          "count": 113,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.20189914432034692,
+          "losses_vs_maximin": 15,
+          "lower_bound": 0.798100855679653
+        }
+      },
+      "maximin_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 26,
+          "harmful": 102,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.5546875,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.10521250000000047,
+          "local_regret": 1.7471132812500003,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.39186874999999977,
+          "utility": 9.39186875,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "mpc_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 40,
+          "harmful": 88,
+          "neutral": 0,
+          "viability_loss": 13
+        },
+        "means": {
+          "changes": 3,
+          "completion": 0.578125,
+          "forced_changes": 0.1171875,
+          "hindsight_portfolio_regret": 2.8439539062500003,
+          "local_regret": 5.4190046875,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.53203359375,
+          "utility": 6.65312734375,
+          "viability": 0.8046875,
+          "violations": 0
+        },
+        "viability": {
+          "count": 103,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.29253835324664956,
+          "losses_vs_maximin": 25,
+          "lower_bound": 0.7074616467533504
+        }
+      },
+      "mpc_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 27,
+          "harmful": 99,
+          "neutral": 2,
+          "viability_loss": 12
+        },
+        "means": {
+          "changes": 2.9453125,
+          "completion": 0.46875,
+          "forced_changes": 0.078125,
+          "hindsight_portfolio_regret": 3.3349171875000003,
+          "local_regret": 5.30477890625,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.5352109374999999,
+          "utility": 6.1621640625,
+          "viability": 0.8125,
+          "violations": 0
+        },
+        "viability": {
+          "count": 104,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.2837414726272695,
+          "losses_vs_maximin": 24,
+          "lower_bound": 0.7162585273727304
+        }
+      },
+      "nominal_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 40,
+          "harmful": 34,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.765625,
+          "completion": 0.9140625,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.6709078125000002,
+          "local_regret": 0.5294492187500001,
+          "queries": 1.96875,
+          "query_cost": 0.07875,
+          "reserve": 0.4303140624999999,
+          "utility": 8.8261734375,
+          "viability": 0.96875,
+          "violations": 0
+        },
+        "viability": {
+          "count": 124,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.08990605514239619,
+          "losses_vs_maximin": 4,
+          "lower_bound": 0.9100939448576038
+        }
+      },
+      "planning_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 26,
+          "harmful": 102,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 3,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.07853906250000044,
+          "local_regret": 2.1317609375,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.4185421874999997,
+          "utility": 9.4185421875,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "planning_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 26,
+          "harmful": 102,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 3,
+          "completion": 0.984375,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.2115578125000005,
+          "local_regret": 2.1581968750000002,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.41833593749999975,
+          "utility": 9.2855234375,
+          "viability": 0.984375,
+          "violations": 0
+        },
+        "viability": {
+          "count": 126,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.0657443124056371,
+          "losses_vs_maximin": 2,
+          "lower_bound": 0.9342556875943628
+        }
+      },
+      "trajectory_dr_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 26,
+          "harmful": 102,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 3,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.07853906250000044,
+          "local_regret": 2.1317609375,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.4185421874999997,
+          "utility": 9.4185421875,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_dr_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 21,
+          "harmful": 103,
+          "neutral": 3,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.9453125,
+          "completion": 0.9140625,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.5406195312499998,
+          "local_regret": 2.5168093750000002,
+          "queries": 0.796875,
+          "query_cost": 0.031875,
+          "reserve": 0.4863835937499998,
+          "utility": 8.95646171875,
+          "viability": 0.9765625,
+          "violations": 0
+        },
+        "viability": {
+          "count": 125,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.07815309564555104,
+          "losses_vs_maximin": 3,
+          "lower_bound": 0.9218469043544489
+        }
+      },
+      "trajectory_nominal_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 90,
+          "harmful": 35,
+          "neutral": 2,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.953125,
+          "completion": 0.9140625,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.49443828125000033,
+          "local_regret": 2.4235109375,
+          "queries": 1.921875,
+          "query_cost": 0.076875,
+          "reserve": 0.5482679687499998,
+          "utility": 9.00264296875,
+          "viability": 0.984375,
+          "violations": 0
+        },
+        "viability": {
+          "count": 126,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.0657443124056371,
+          "losses_vs_maximin": 2,
+          "lower_bound": 0.9342556875943628
+        }
+      },
+      "trajectory_nominal_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 46,
+          "harmful": 78,
+          "neutral": 3,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.9375,
+          "completion": 0.9140625,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.5894921874999999,
+          "local_regret": 2.49789140625,
+          "queries": 1.2890625,
+          "query_cost": 0.051562500000000004,
+          "reserve": 0.5177453124999998,
+          "utility": 8.9075890625,
+          "viability": 0.9609375,
+          "violations": 0
+        },
+        "viability": {
+          "count": 123,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.10119494520173364,
+          "losses_vs_maximin": 5,
+          "lower_bound": 0.8988050547982663
+        }
+      },
+      "trajectory_worst_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 26,
+          "harmful": 102,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 3,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.07853906250000044,
+          "local_regret": 2.1317609375,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.4185421874999997,
+          "utility": 9.4185421875,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_worst_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 22,
+          "harmful": 103,
+          "neutral": 3,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.96875,
+          "completion": 0.9140625,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.5368953125,
+          "local_regret": 2.41199375,
+          "queries": 0.640625,
+          "query_cost": 0.025625000000000002,
+          "reserve": 0.48385781249999976,
+          "utility": 8.9601859375,
+          "viability": 0.9765625,
+          "violations": 0
+        },
+        "viability": {
+          "count": 125,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.07815309564555104,
+          "losses_vs_maximin": 3,
+          "lower_bound": 0.9218469043544489
+        }
+      },
+      "worst_case_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.5546875,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 2.53928828125,
+          "local_regret": 0.65801953125,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.50076171875,
+          "utility": 6.95779296875,
+          "viability": 0.8828125,
+          "violations": 0
+        },
+        "viability": {
+          "count": 113,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.20189914432034692,
+          "losses_vs_maximin": 15,
+          "lower_bound": 0.798100855679653
+        }
+      }
+    },
+    "queue_below": {
+      "dr_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 36,
+          "harmful": 35,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.671875,
+          "completion": 0.8125,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 1.04092421875,
+          "local_regret": 0.6160468750000001,
+          "queries": 1.84375,
+          "query_cost": 0.07375,
+          "reserve": 0.4425382812499999,
+          "utility": 8.46449140625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "frozen_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.484375,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 2.47816171875,
+          "local_regret": 0.7622109374999999,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.5057695312499999,
+          "utility": 7.0272539062499995,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "maximin_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 49,
+          "harmful": 79,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.484375,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.11554375000000042,
+          "local_regret": 1.6365703125000002,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.38987187499999976,
+          "utility": 9.389871874999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "mpc_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 31,
+          "harmful": 97,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 3,
+          "completion": 0.4765625,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 2.6668078125,
+          "local_regret": 5.50415390625,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.5085296874999999,
+          "utility": 6.8386078125,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "mpc_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 33,
+          "harmful": 95,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.671875,
+          "completion": 0.328125,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 3.21749921875,
+          "local_regret": 4.44644453125,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.6453382812499999,
+          "utility": 6.28791640625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "nominal_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 36,
+          "harmful": 35,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.671875,
+          "completion": 0.8125,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 1.04092421875,
+          "local_regret": 0.6160468750000001,
+          "queries": 1.84375,
+          "query_cost": 0.07375,
+          "reserve": 0.4425382812499999,
+          "utility": 8.46449140625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "planning_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 49,
+          "harmful": 79,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 3,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.08633906250000038,
+          "local_regret": 2.084028125,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.41907656249999975,
+          "utility": 9.419076562499999,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "planning_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 49,
+          "harmful": 79,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 3,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.08412031250000035,
+          "local_regret": 2.081809375,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.42129531249999974,
+          "utility": 9.4212953125,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_dr_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 49,
+          "harmful": 79,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 3,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.08633906250000038,
+          "local_regret": 2.084028125,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.41907656249999975,
+          "utility": 9.419076562499999,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_dr_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 49,
+          "harmful": 79,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 3,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.060051562499999794,
+          "local_regret": 2.1391343750000003,
+          "queries": 0.6171875,
+          "query_cost": 0.0246875,
+          "reserve": 0.47005156249999974,
+          "utility": 9.4453640625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_nominal_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 92,
+          "harmful": 36,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 3,
+          "completion": 0.9140625,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.4598242187500002,
+          "local_regret": 2.35171640625,
+          "queries": 1.984375,
+          "query_cost": 0.079375,
+          "reserve": 0.5429351562499999,
+          "utility": 9.04559140625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_nominal_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 56,
+          "harmful": 72,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.9921875,
+          "completion": 0.9140625,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.46052656249999985,
+          "local_regret": 2.3463421875,
+          "queries": 1.4453125,
+          "query_cost": 0.0578125,
+          "reserve": 0.5187171874999998,
+          "utility": 9.0448890625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_worst_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 49,
+          "harmful": 79,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 3,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.08633906250000038,
+          "local_regret": 2.084028125,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.41907656249999975,
+          "utility": 9.419076562499999,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_worst_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 49,
+          "harmful": 79,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 3,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.060051562499999794,
+          "local_regret": 2.1391343750000003,
+          "queries": 0.6171875,
+          "query_cost": 0.0246875,
+          "reserve": 0.47005156249999974,
+          "utility": 9.4453640625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "worst_case_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.484375,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 2.47816171875,
+          "local_regret": 0.7622109374999999,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.5057695312499999,
+          "utility": 7.0272539062499995,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      }
+    },
+    "queue_exact": {
+      "dr_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 49,
+          "harmful": 29,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.75,
+          "completion": 0.90625,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.7879093750000001,
+          "local_regret": 0.48196875000000006,
+          "queries": 1.96875,
+          "query_cost": 0.07875,
+          "reserve": 0.43028749999999993,
+          "utility": 8.69919375,
+          "viability": 0.9453125,
+          "violations": 0
+        },
+        "viability": {
+          "count": 121,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.12278744958826246,
+          "losses_vs_maximin": 7,
+          "lower_bound": 0.8772125504117375
+        }
+      },
+      "frozen_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.5078125,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 2.9582046875000003,
+          "local_regret": 0.72751171875,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.5035078125,
+          "utility": 6.5288984375,
+          "viability": 0.828125,
+          "violations": 0
+        },
+        "viability": {
+          "count": 106,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.2659917807077747,
+          "losses_vs_maximin": 22,
+          "lower_bound": 0.7340082192922253
+        }
+      },
+      "maximin_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 39,
+          "harmful": 89,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.5078125,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.09938281250000038,
+          "local_regret": 1.6581914062500003,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.3877203124999997,
+          "utility": 9.387720312499999,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "mpc_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 40,
+          "harmful": 88,
+          "neutral": 0,
+          "viability_loss": 9
+        },
+        "means": {
+          "changes": 2.9453125,
+          "completion": 0.5625,
+          "forced_changes": 0.1953125,
+          "hindsight_portfolio_regret": 3.1053687500000002,
+          "local_regret": 5.36615390625,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.5399375,
+          "utility": 6.381734375,
+          "viability": 0.75,
+          "violations": 0
+        },
+        "viability": {
+          "count": 96,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.3528485340075211,
+          "losses_vs_maximin": 32,
+          "lower_bound": 0.6471514659924789
+        }
+      },
+      "mpc_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 34,
+          "harmful": 92,
+          "neutral": 2,
+          "viability_loss": 8
+        },
+        "means": {
+          "changes": 2.8828125,
+          "completion": 0.4296875,
+          "forced_changes": 0.140625,
+          "hindsight_portfolio_regret": 3.7432328125,
+          "local_regret": 5.02283984375,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.5544171874999999,
+          "utility": 5.7438703124999995,
+          "viability": 0.7421875,
+          "violations": 0
+        },
+        "viability": {
+          "count": 95,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.3613018343055415,
+          "losses_vs_maximin": 33,
+          "lower_bound": 0.6386981656944585
+        }
+      },
+      "nominal_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 49,
+          "harmful": 29,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.75,
+          "completion": 0.90625,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.7879093750000001,
+          "local_regret": 0.48196875000000006,
+          "queries": 1.96875,
+          "query_cost": 0.07875,
+          "reserve": 0.43028749999999993,
+          "utility": 8.69919375,
+          "viability": 0.9453125,
+          "violations": 0
+        },
+        "viability": {
+          "count": 121,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.12278744958826246,
+          "losses_vs_maximin": 7,
+          "lower_bound": 0.8772125504117375
+        }
+      },
+      "planning_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 39,
+          "harmful": 89,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.96875,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.0741437500000003,
+          "local_regret": 2.0577171875,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.41295937499999974,
+          "utility": 9.412959375,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "planning_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 39,
+          "harmful": 89,
+          "neutral": 0,
+          "viability_loss": 2
+        },
+        "means": {
+          "changes": 3,
+          "completion": 0.96875,
+          "forced_changes": 0.0390625,
+          "hindsight_portfolio_regret": 0.31039843750000035,
+          "local_regret": 2.12062421875,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.42670468749999974,
+          "utility": 9.1767046875,
+          "viability": 0.96875,
+          "violations": 0
+        },
+        "viability": {
+          "count": 124,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.08990605514239619,
+          "losses_vs_maximin": 4,
+          "lower_bound": 0.9100939448576038
+        }
+      },
+      "trajectory_dr_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 39,
+          "harmful": 89,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.96875,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.0741437500000003,
+          "local_regret": 2.0577171875,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.41295937499999974,
+          "utility": 9.412959375,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_dr_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 34,
+          "harmful": 91,
+          "neutral": 3,
+          "viability_loss": 4
+        },
+        "means": {
+          "changes": 2.96875,
+          "completion": 0.875,
+          "forced_changes": 0.0234375,
+          "hindsight_portfolio_regret": 0.8943765624999996,
+          "local_regret": 2.5830101562500003,
+          "queries": 0.8671875,
+          "query_cost": 0.0346875,
+          "reserve": 0.4965546874999998,
+          "utility": 8.592726562500001,
+          "viability": 0.921875,
+          "violations": 0
+        },
+        "viability": {
+          "count": 118,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.1535046623606448,
+          "losses_vs_maximin": 10,
+          "lower_bound": 0.8464953376393551
+        }
+      },
+      "trajectory_nominal_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 86,
+          "harmful": 38,
+          "neutral": 3,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.890625,
+          "completion": 0.8984375,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.6735125000000002,
+          "local_regret": 2.33041640625,
+          "queries": 1.875,
+          "query_cost": 0.075,
+          "reserve": 0.5350749999999999,
+          "utility": 8.813590625,
+          "viability": 0.953125,
+          "violations": 0
+        },
+        "viability": {
+          "count": 122,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.11213144327634303,
+          "losses_vs_maximin": 6,
+          "lower_bound": 0.8878685567236569
+        }
+      },
+      "trajectory_nominal_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 52,
+          "harmful": 73,
+          "neutral": 3,
+          "viability_loss": 1
+        },
+        "means": {
+          "changes": 2.96875,
+          "completion": 0.8984375,
+          "forced_changes": 0.0078125,
+          "hindsight_portfolio_regret": 0.6995742187499998,
+          "local_regret": 2.5507875,
+          "queries": 1.359375,
+          "query_cost": 0.054375,
+          "reserve": 0.5118257812499998,
+          "utility": 8.78752890625,
+          "viability": 0.9453125,
+          "violations": 0
+        },
+        "viability": {
+          "count": 121,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.12278744958826246,
+          "losses_vs_maximin": 7,
+          "lower_bound": 0.8772125504117375
+        }
+      },
+      "trajectory_worst_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 39,
+          "harmful": 89,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.96875,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.0741437500000003,
+          "local_regret": 2.0577171875,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.41295937499999974,
+          "utility": 9.412959375,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_worst_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 37,
+          "harmful": 89,
+          "neutral": 2,
+          "viability_loss": 4
+        },
+        "means": {
+          "changes": 2.9765625,
+          "completion": 0.9296875,
+          "forced_changes": 0.0390625,
+          "hindsight_portfolio_regret": 0.5740257812499998,
+          "local_regret": 2.27569453125,
+          "queries": 0.578125,
+          "query_cost": 0.023125,
+          "reserve": 0.4869835937499998,
+          "utility": 8.91307734375,
+          "viability": 0.9375,
+          "violations": 0
+        },
+        "viability": {
+          "count": 120,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.13321252928519683,
+          "losses_vs_maximin": 8,
+          "lower_bound": 0.8667874707148031
+        }
+      },
+      "worst_case_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.5078125,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 2.9582046875000003,
+          "local_regret": 0.72751171875,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.5035078125,
+          "utility": 6.5288984375,
+          "viability": 0.828125,
+          "violations": 0
+        },
+        "viability": {
+          "count": 106,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.2659917807077747,
+          "losses_vs_maximin": 22,
+          "lower_bound": 0.7340082192922253
+        }
+      }
+    },
+    "thermal_mismatch": {
+      "dr_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 30,
+          "harmful": 53,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.796875,
+          "completion": 0.25,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 1.9063218750000004,
+          "local_regret": 2.014990625,
+          "queries": 1.71875,
+          "query_cost": 0.06875,
+          "reserve": 0.7254687499999997,
+          "utility": 5.46140625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "frozen_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.2578125,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 1.7403093750000003,
+          "local_regret": 1.5647624999999998,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.7309343749999997,
+          "utility": 5.6274187499999995,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "maximin_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 45,
+          "harmful": 83,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 1.734375,
+          "completion": 0.09375,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 2.6158625000000004,
+          "local_regret": 2.65683125,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.6991312499999995,
+          "utility": 4.751865625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "mpc_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 41,
+          "harmful": 52,
+          "neutral": 35,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.6484375,
+          "completion": 0.25,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 1.6827874999999999,
+          "local_regret": 3.384659375,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.8724406249999999,
+          "utility": 5.684940625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "mpc_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 52,
+          "harmful": 71,
+          "neutral": 2,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 1.921875,
+          "completion": 0.28125,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 1.4918156249999999,
+          "local_regret": 2.444575,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.916928125,
+          "utility": 5.8759125,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "nominal_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 30,
+          "harmful": 53,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.796875,
+          "completion": 0.25,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 1.9063218750000004,
+          "local_regret": 2.014990625,
+          "queries": 1.71875,
+          "query_cost": 0.06875,
+          "reserve": 0.7254687499999997,
+          "utility": 5.46140625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "planning_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 52,
+          "harmful": 76,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.453125,
+          "completion": 0.1015625,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 2.4638250000000004,
+          "local_regret": 2.8903781250000002,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.8628874999999996,
+          "utility": 4.903903124999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "planning_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 47,
+          "harmful": 80,
+          "neutral": 1,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.515625,
+          "completion": 0.1171875,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 2.4212375,
+          "local_regret": 2.9526375000000002,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.8214906249999996,
+          "utility": 4.946490624999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_dr_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 35,
+          "harmful": 74,
+          "neutral": 8,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.0390625,
+          "completion": 0.265625,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 1.7639875000000003,
+          "local_regret": 2.688025,
+          "queries": 2.671875,
+          "query_cost": 0.106875,
+          "reserve": 0.8024124999999998,
+          "utility": 5.6037406249999995,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_dr_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 57,
+          "harmful": 57,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.203125,
+          "completion": 0.28125,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 1.6790718750000002,
+          "local_regret": 2.744103125,
+          "queries": 2.0703125,
+          "query_cost": 0.0828125,
+          "reserve": 0.7773281249999997,
+          "utility": 5.688656249999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_nominal_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 35,
+          "harmful": 74,
+          "neutral": 8,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.0390625,
+          "completion": 0.265625,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 1.7652125000000003,
+          "local_regret": 2.688759375,
+          "queries": 2.671875,
+          "query_cost": 0.106875,
+          "reserve": 0.8011874999999997,
+          "utility": 5.602515625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_nominal_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 52,
+          "harmful": 45,
+          "neutral": 17,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.1796875,
+          "completion": 0.34375,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 1.3943375000000002,
+          "local_regret": 2.7147,
+          "queries": 2.3359375,
+          "query_cost": 0.0934375,
+          "reserve": 0.7777656249999998,
+          "utility": 5.9733906249999995,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_worst_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 41,
+          "harmful": 70,
+          "neutral": 10,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2,
+          "completion": 0.2578125,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 1.8208906250000003,
+          "local_regret": 2.6844593750000003,
+          "queries": 1.6484375,
+          "query_cost": 0.0659375,
+          "reserve": 0.8139468749999996,
+          "utility": 5.5468375,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_worst_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 52,
+          "harmful": 66,
+          "neutral": 2,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.171875,
+          "completion": 0.25,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 1.8571625,
+          "local_regret": 2.66243125,
+          "queries": 1.0078125,
+          "query_cost": 0.0403125,
+          "reserve": 0.7950187499999997,
+          "utility": 5.510565625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "worst_case_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.2578125,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 1.7403093750000003,
+          "local_regret": 1.5647624999999998,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.7309343749999997,
+          "utility": 5.6274187499999995,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      }
+    },
+    "thermal_nominal": {
+      "dr_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 7,
+          "harmful": 71,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.7421875,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.5065156250000004,
+          "local_regret": 0.5515625,
+          "queries": 1.953125,
+          "query_cost": 0.078125,
+          "reserve": 0.3183468749999999,
+          "utility": 9.21483125,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "frozen_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.3880906250000005,
+          "local_regret": 0.5484374999999999,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.43872499999999987,
+          "utility": 9.33325625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "maximin_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 44,
+          "harmful": 84,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.4430281250000005,
+          "local_regret": 1.43984375,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.27831874999999984,
+          "utility": 9.27831875,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "mpc_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 30,
+          "harmful": 50,
+          "neutral": 48,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.34375,
+          "completion": 0.9765625,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.36209062500000033,
+          "local_regret": 3.9346218749999995,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.6541781249999999,
+          "utility": 9.35925625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "mpc_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 53,
+          "harmful": 24,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 1.78125,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.1603843750000002,
+          "local_regret": 2.51569375,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.7133062499999999,
+          "utility": 9.5609625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "nominal_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 7,
+          "harmful": 71,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.7421875,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.5065156250000004,
+          "local_regret": 0.5515625,
+          "queries": 1.953125,
+          "query_cost": 0.078125,
+          "reserve": 0.3183468749999999,
+          "utility": 9.21483125,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "planning_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 34,
+          "harmful": 94,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 3,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.26252187500000057,
+          "local_regret": 2.1605000000000003,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.4588249999999998,
+          "utility": 9.458825,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "planning_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 29,
+          "harmful": 94,
+          "neutral": 5,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.9375,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.2505156250000005,
+          "local_regret": 2.19398125,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.4864562499999998,
+          "utility": 9.47083125,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_dr_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 50,
+          "harmful": 72,
+          "neutral": 6,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.7109375,
+          "completion": 0.9921875,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.3178875000000004,
+          "local_regret": 2.605134375,
+          "queries": 3.5859375,
+          "query_cost": 0.1434375,
+          "reserve": 0.640646875,
+          "utility": 9.403459375,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_dr_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 39,
+          "harmful": 78,
+          "neutral": 1,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.7578125,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.2993093750000001,
+          "local_regret": 2.519596875,
+          "queries": 2.7109375,
+          "query_cost": 0.1084375,
+          "reserve": 0.5851624999999999,
+          "utility": 9.4220375,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_nominal_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 46,
+          "harmful": 76,
+          "neutral": 6,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.7109375,
+          "completion": 0.9921875,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.3256250000000004,
+          "local_regret": 2.646546875,
+          "queries": 3.5859375,
+          "query_cost": 0.1434375,
+          "reserve": 0.6407218749999999,
+          "utility": 9.395721875,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_nominal_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 37,
+          "harmful": 60,
+          "neutral": 21,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.7421875,
+          "completion": 0.9921875,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.3124625000000001,
+          "local_regret": 2.586178125,
+          "queries": 2.9375,
+          "query_cost": 0.1175,
+          "reserve": 0.6142749999999999,
+          "utility": 9.408884375,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_worst_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 44,
+          "harmful": 64,
+          "neutral": 20,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.5078125,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.22923437500000027,
+          "local_regret": 2.18265625,
+          "queries": 2.15625,
+          "query_cost": 0.08625000000000001,
+          "reserve": 0.6291437499999999,
+          "utility": 9.4921125,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_worst_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 55,
+          "harmful": 62,
+          "neutral": 5,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.796875,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.20092812499999968,
+          "local_regret": 2.09886875,
+          "queries": 1,
+          "query_cost": 0.04,
+          "reserve": 0.5877624999999999,
+          "utility": 9.520418750000001,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "worst_case_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.3880906250000005,
+          "local_regret": 0.5484374999999999,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.43872499999999987,
+          "utility": 9.33325625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      }
+    },
+    "thermal_shift": {
+      "dr_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.96875,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.36739687499999996,
+          "local_regret": 1.1171875,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.5176031249999998,
+          "utility": 9.169946874999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "frozen_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.96875,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.36739687499999996,
+          "local_regret": 1.1171875,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.5176031249999998,
+          "utility": 9.169946874999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "maximin_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 99,
+          "harmful": 29,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.21758749999999993,
+          "local_regret": 0.7421875,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.3197562499999998,
+          "utility": 9.31975625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "mpc_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 34,
+          "harmful": 39,
+          "neutral": 55,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.046875,
+          "completion": 0.6171875,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 1.7938,
+          "local_regret": 2.9872406249999996,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.6146374999999997,
+          "utility": 7.74354375,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "mpc_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 5,
+          "harmful": 13,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.421875,
+          "completion": 0.96875,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.3370499999999999,
+          "local_regret": 1.5853,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.5733406249999998,
+          "utility": 9.20029375,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "nominal_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.96875,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.36739687499999996,
+          "local_regret": 1.1171875,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.5176031249999998,
+          "utility": 9.169946874999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "planning_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 75,
+          "harmful": 53,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 3,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.037756250000000005,
+          "local_regret": 1.45575625,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.4995874999999998,
+          "utility": 9.4995875,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "planning_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 42,
+          "harmful": 70,
+          "neutral": 16,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.6796875,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.105246875,
+          "local_regret": 1.897196875,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.5219406249999998,
+          "utility": 9.432096875,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_dr_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 75,
+          "harmful": 53,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 3,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.037756250000000005,
+          "local_regret": 1.45575625,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.4995874999999998,
+          "utility": 9.4995875,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_dr_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 42,
+          "harmful": 70,
+          "neutral": 16,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.6796875,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.105246875,
+          "local_regret": 1.897196875,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.5219406249999998,
+          "utility": 9.432096875,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_nominal_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 75,
+          "harmful": 53,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 3,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.037756250000000005,
+          "local_regret": 1.45575625,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.4995874999999998,
+          "utility": 9.4995875,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_nominal_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 25,
+          "harmful": 103,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.625,
+          "completion": 0.6953125,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 1.6149781249999997,
+          "local_regret": 2.682665625,
+          "queries": 1.3359375,
+          "query_cost": 0.24046874999999998,
+          "reserve": 0.6100999999999999,
+          "utility": 7.922365625,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_worst_h2": {
+        "first_departure_counterfactual": {
+          "beneficial": 75,
+          "harmful": 53,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 3,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.037756250000000005,
+          "local_regret": 1.45575625,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.4995874999999998,
+          "utility": 9.4995875,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "trajectory_worst_h4": {
+        "first_departure_counterfactual": {
+          "beneficial": 42,
+          "harmful": 70,
+          "neutral": 16,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.6796875,
+          "completion": 1,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.105246875,
+          "local_regret": 1.897196875,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.5219406249999998,
+          "utility": 9.432096875,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      },
+      "worst_case_h1": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.96875,
+          "forced_changes": 0,
+          "hindsight_portfolio_regret": 0.36739687499999996,
+          "local_regret": 1.1171875,
+          "queries": 0,
+          "query_cost": 0.0,
+          "reserve": 0.5176031249999998,
+          "utility": 9.169946874999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "viability": {
+          "count": 128,
+          "gains_vs_maximin": 0,
+          "loss_upper_bound": 0.036711453590029114,
+          "losses_vs_maximin": 0,
+          "lower_bound": 0.9632885464099709
+        }
+      }
+    }
+  }
+}

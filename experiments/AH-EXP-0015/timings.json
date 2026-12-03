@@ -1,0 +1,20 @@
+{
+  "first_departure_replay_seconds": 221.52145260900068,
+  "simulation_seconds": {
+    "dr_h1": 0.36444673599930866,
+    "frozen_h1": 0.25553810700034774,
+    "maximin_h1": 0.2971704839983431,
+    "mpc_h2": 13.339262265000343,
+    "mpc_h4": 27.876512465002065,
+    "nominal_h1": 0.38293665299772783,
+    "planning_h2": 13.484008794002307,
+    "planning_h4": 32.31292156400218,
+    "trajectory_dr_h2": 13.365662739002687,
+    "trajectory_dr_h4": 33.010130139999205,
+    "trajectory_nominal_h2": 14.411158811000973,
+    "trajectory_nominal_h4": 33.609521487997085,
+    "trajectory_worst_h2": 13.724306217004369,
+    "trajectory_worst_h4": 34.33383767600003,
+    "worst_case_h1": 0.36313673399922664
+  }
+}
