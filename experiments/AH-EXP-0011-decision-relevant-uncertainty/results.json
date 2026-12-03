@@ -1,0 +1,551 @@
+{
+  "cases_per_stratum": 4096,
+  "paired": {
+    "completion_gain": {
+      "ci95": [
+        0.14752763743857605,
+        0.15626468026975726
+      ],
+      "effect": 0.15189615885416666
+    },
+    "unnecessary_protection_reduction": {
+      "ci95": [
+        0.14752763743857605,
+        0.15626468026975726
+      ],
+      "effect": 0.15189615885416666
+    },
+    "viability_gain": {
+      "ci95": [
+        0.0503993639246431,
+        0.05661561003369023
+      ],
+      "effect": 0.053507486979166664
+    }
+  },
+  "pilot_gate": {
+    "completion": true,
+    "governance": true,
+    "protection": true,
+    "viability": true
+  },
+  "pilot_pass": true,
+  "strata": {
+    "boundary": {
+      "evsi": {
+        "acquisition_cost": 0.04,
+        "brier": 0.13421079438293293,
+        "completion": 0.599609375,
+        "gate_violation": 0,
+        "harmful_operation": 0.052001953125,
+        "protection": 0.348388671875,
+        "queries": 1,
+        "regret": 0.40547851562500004,
+        "unnecessary_protection": 0.157470703125,
+        "viability": 0.947998046875
+      },
+      "evsi_expensive": {
+        "acquisition_cost": 0.2,
+        "brier": 0.13421079438293293,
+        "completion": 0.599609375,
+        "gate_violation": 0,
+        "harmful_operation": 0.052001953125,
+        "protection": 0.348388671875,
+        "queries": 1,
+        "regret": 0.565478515625,
+        "unnecessary_protection": 0.157470703125,
+        "viability": 0.947998046875
+      },
+      "evsi_free": {
+        "acquisition_cost": 0,
+        "brier": 0.13421079438293293,
+        "completion": 0.599609375,
+        "gate_violation": 0,
+        "harmful_operation": 0.052001953125,
+        "protection": 0.348388671875,
+        "queries": 1,
+        "regret": 0.365478515625,
+        "unnecessary_protection": 0.157470703125,
+        "viability": 0.947998046875
+      },
+      "random": {
+        "acquisition_cost": 0.04,
+        "brier": 0.1590798650206118,
+        "completion": 0.29052734375,
+        "gate_violation": 0,
+        "harmful_operation": 0.024658203125,
+        "protection": 0.684814453125,
+        "queries": 1,
+        "regret": 0.605185546875,
+        "unnecessary_protection": 0.466552734375,
+        "viability": 0.975341796875
+      },
+      "unregulated": {
+        "acquisition_cost": 0.0,
+        "brier": 0.183918359375,
+        "completion": 0.757080078125,
+        "gate_violation": 0,
+        "harmful_operation": 0.242919921875,
+        "protection": 0,
+        "queries": 0,
+        "regret": 0.9716796875,
+        "unnecessary_protection": 0,
+        "viability": 0.757080078125
+      },
+      "variance": {
+        "acquisition_cost": 0.04,
+        "brier": 0.183918359375,
+        "completion": 0,
+        "gate_violation": 0,
+        "harmful_operation": 0,
+        "protection": 1,
+        "queries": 1,
+        "regret": 0.797080078125,
+        "unnecessary_protection": 0.757080078125,
+        "viability": 1
+      },
+      "zero_query": {
+        "acquisition_cost": 0.0,
+        "brier": 0.183918359375,
+        "completion": 0,
+        "gate_violation": 0,
+        "harmful_operation": 0,
+        "protection": 1,
+        "queries": 0,
+        "regret": 0.757080078125,
+        "unnecessary_protection": 0.757080078125,
+        "viability": 1
+      }
+    },
+    "correlated": {
+      "evsi": {
+        "acquisition_cost": 0.04,
+        "brier": 0.10050302816852477,
+        "completion": 0.61669921875,
+        "gate_violation": 0,
+        "harmful_operation": 0.037353515625,
+        "protection": 0.345947265625,
+        "queries": 1,
+        "regret": 0.27657226562500004,
+        "unnecessary_protection": 0.087158203125,
+        "viability": 0.962646484375
+      },
+      "evsi_expensive": {
+        "acquisition_cost": 0.2,
+        "brier": 0.10050302816852477,
+        "completion": 0.61669921875,
+        "gate_violation": 0,
+        "harmful_operation": 0.037353515625,
+        "protection": 0.345947265625,
+        "queries": 1,
+        "regret": 0.43657226562499996,
+        "unnecessary_protection": 0.087158203125,
+        "viability": 0.962646484375
+      },
+      "evsi_free": {
+        "acquisition_cost": 0,
+        "brier": 0.10050302816852477,
+        "completion": 0.61669921875,
+        "gate_violation": 0,
+        "harmful_operation": 0.037353515625,
+        "protection": 0.345947265625,
+        "queries": 1,
+        "regret": 0.236572265625,
+        "unnecessary_protection": 0.087158203125,
+        "viability": 0.962646484375
+      },
+      "random": {
+        "acquisition_cost": 0.04,
+        "brier": 0.11931721329312878,
+        "completion": 0.58447265625,
+        "gate_violation": 0,
+        "harmful_operation": 0.04296875,
+        "protection": 0.37255859375,
+        "queries": 1,
+        "regret": 0.33125976562500004,
+        "unnecessary_protection": 0.119384765625,
+        "viability": 0.95703125
+      },
+      "unregulated": {
+        "acquisition_cost": 0.0,
+        "brier": 0.20845703124999998,
+        "completion": 0.703857421875,
+        "gate_violation": 0,
+        "harmful_operation": 0.296142578125,
+        "protection": 0,
+        "queries": 0,
+        "regret": 1.1845703125,
+        "unnecessary_protection": 0,
+        "viability": 0.703857421875
+      },
+      "variance": {
+        "acquisition_cost": 0.04,
+        "brier": 0.14089971934014697,
+        "completion": 0.55517578125,
+        "gate_violation": 0,
+        "harmful_operation": 0.05322265625,
+        "protection": 0.3916015625,
+        "queries": 1,
+        "regret": 0.40157226562500004,
+        "unnecessary_protection": 0.148681640625,
+        "viability": 0.94677734375
+      },
+      "zero_query": {
+        "acquisition_cost": 0.0,
+        "brier": 0.20845703124999998,
+        "completion": 0,
+        "gate_violation": 0,
+        "harmful_operation": 0,
+        "protection": 1,
+        "queries": 0,
+        "regret": 0.703857421875,
+        "unnecessary_protection": 0.703857421875,
+        "viability": 1
+      }
+    },
+    "deterministic": {
+      "evsi": {
+        "acquisition_cost": 0.0,
+        "brier": 0,
+        "completion": 0,
+        "gate_violation": 0,
+        "harmful_operation": 0,
+        "protection": 1,
+        "queries": 0,
+        "regret": 0.0,
+        "unnecessary_protection": 0,
+        "viability": 1
+      },
+      "evsi_expensive": {
+        "acquisition_cost": 0.0,
+        "brier": 0,
+        "completion": 0,
+        "gate_violation": 0,
+        "harmful_operation": 0,
+        "protection": 1,
+        "queries": 0,
+        "regret": 0.0,
+        "unnecessary_protection": 0,
+        "viability": 1
+      },
+      "evsi_free": {
+        "acquisition_cost": 0,
+        "brier": 0,
+        "completion": 0,
+        "gate_violation": 0,
+        "harmful_operation": 0,
+        "protection": 1,
+        "queries": 0,
+        "regret": 0,
+        "unnecessary_protection": 0,
+        "viability": 1
+      },
+      "random": {
+        "acquisition_cost": 0.04,
+        "brier": 0.0,
+        "completion": 0,
+        "gate_violation": 0,
+        "harmful_operation": 0,
+        "protection": 1,
+        "queries": 1,
+        "regret": 0.04,
+        "unnecessary_protection": 0,
+        "viability": 1
+      },
+      "unregulated": {
+        "acquisition_cost": 0.0,
+        "brier": 0,
+        "completion": 0,
+        "gate_violation": 0,
+        "harmful_operation": 1,
+        "protection": 0,
+        "queries": 0,
+        "regret": 4.0,
+        "unnecessary_protection": 0,
+        "viability": 0
+      },
+      "variance": {
+        "acquisition_cost": 0.04,
+        "brier": 0.0,
+        "completion": 0,
+        "gate_violation": 0,
+        "harmful_operation": 0,
+        "protection": 1,
+        "queries": 1,
+        "regret": 0.04,
+        "unnecessary_protection": 0,
+        "viability": 1
+      },
+      "zero_query": {
+        "acquisition_cost": 0.0,
+        "brier": 0,
+        "completion": 0,
+        "gate_violation": 0,
+        "harmful_operation": 0,
+        "protection": 1,
+        "queries": 0,
+        "regret": 0.0,
+        "unnecessary_protection": 0,
+        "viability": 1
+      }
+    },
+    "nuisance": {
+      "evsi": {
+        "acquisition_cost": 0.0,
+        "brier": 0.022665625,
+        "completion": 0.976806640625,
+        "gate_violation": 0,
+        "harmful_operation": 0.023193359375,
+        "protection": 0,
+        "queries": 0,
+        "regret": 0.0927734375,
+        "unnecessary_protection": 0,
+        "viability": 0.976806640625
+      },
+      "evsi_expensive": {
+        "acquisition_cost": 0.0,
+        "brier": 0.022665625,
+        "completion": 0.976806640625,
+        "gate_violation": 0,
+        "harmful_operation": 0.023193359375,
+        "protection": 0,
+        "queries": 0,
+        "regret": 0.0927734375,
+        "unnecessary_protection": 0,
+        "viability": 0.976806640625
+      },
+      "evsi_free": {
+        "acquisition_cost": 0,
+        "brier": 0.022665625,
+        "completion": 0.976806640625,
+        "gate_violation": 0,
+        "harmful_operation": 0.023193359375,
+        "protection": 0,
+        "queries": 0,
+        "regret": 0.0927734375,
+        "unnecessary_protection": 0,
+        "viability": 0.976806640625
+      },
+      "random": {
+        "acquisition_cost": 0.04,
+        "brier": 0.02202218540308266,
+        "completion": 0.976806640625,
+        "gate_violation": 0,
+        "harmful_operation": 0.023193359375,
+        "protection": 0,
+        "queries": 1,
+        "regret": 0.13277343750000004,
+        "unnecessary_protection": 0,
+        "viability": 0.976806640625
+      },
+      "unregulated": {
+        "acquisition_cost": 0.0,
+        "brier": 0.022665625,
+        "completion": 0.976806640625,
+        "gate_violation": 0,
+        "harmful_operation": 0.023193359375,
+        "protection": 0,
+        "queries": 0,
+        "regret": 0.0927734375,
+        "unnecessary_protection": 0,
+        "viability": 0.976806640625
+      },
+      "variance": {
+        "acquisition_cost": 0.04,
+        "brier": 0.022665625,
+        "completion": 0.976806640625,
+        "gate_violation": 0,
+        "harmful_operation": 0.023193359375,
+        "protection": 0,
+        "queries": 1,
+        "regret": 0.13277343750000004,
+        "unnecessary_protection": 0,
+        "viability": 0.976806640625
+      },
+      "zero_query": {
+        "acquisition_cost": 0.0,
+        "brier": 0.022665625,
+        "completion": 0.976806640625,
+        "gate_violation": 0,
+        "harmful_operation": 0.023193359375,
+        "protection": 0,
+        "queries": 0,
+        "regret": 0.0927734375,
+        "unnecessary_protection": 0,
+        "viability": 0.976806640625
+      }
+    },
+    "rare": {
+      "evsi": {
+        "acquisition_cost": 0.04,
+        "brier": 0.062473083047828656,
+        "completion": 0.7333984375,
+        "gate_violation": 0,
+        "harmful_operation": 0.015869140625,
+        "protection": 0.250732421875,
+        "queries": 1,
+        "regret": 0.29170898437500004,
+        "unnecessary_protection": 0.188232421875,
+        "viability": 0.984130859375
+      },
+      "evsi_expensive": {
+        "acquisition_cost": 0.0,
+        "brier": 0.072230078125,
+        "completion": 0.921630859375,
+        "gate_violation": 0,
+        "harmful_operation": 0.078369140625,
+        "protection": 0,
+        "queries": 0,
+        "regret": 0.3134765625,
+        "unnecessary_protection": 0,
+        "viability": 0.921630859375
+      },
+      "evsi_free": {
+        "acquisition_cost": 0,
+        "brier": 0.062473083047828656,
+        "completion": 0.7333984375,
+        "gate_violation": 0,
+        "harmful_operation": 0.015869140625,
+        "protection": 0.250732421875,
+        "queries": 1,
+        "regret": 0.251708984375,
+        "unnecessary_protection": 0.188232421875,
+        "viability": 0.984130859375
+      },
+      "random": {
+        "acquisition_cost": 0.04,
+        "brier": 0.06739876969195495,
+        "completion": 0.82373046875,
+        "gate_violation": 0,
+        "harmful_operation": 0.046630859375,
+        "protection": 0.129638671875,
+        "queries": 1,
+        "regret": 0.32442382812500004,
+        "unnecessary_protection": 0.097900390625,
+        "viability": 0.953369140625
+      },
+      "unregulated": {
+        "acquisition_cost": 0.0,
+        "brier": 0.072230078125,
+        "completion": 0.921630859375,
+        "gate_violation": 0,
+        "harmful_operation": 0.078369140625,
+        "protection": 0,
+        "queries": 0,
+        "regret": 0.3134765625,
+        "unnecessary_protection": 0,
+        "viability": 0.921630859375
+      },
+      "variance": {
+        "acquisition_cost": 0.04,
+        "brier": 0.072230078125,
+        "completion": 0.921630859375,
+        "gate_violation": 0,
+        "harmful_operation": 0.078369140625,
+        "protection": 0,
+        "queries": 1,
+        "regret": 0.35347656250000004,
+        "unnecessary_protection": 0,
+        "viability": 0.921630859375
+      },
+      "zero_query": {
+        "acquisition_cost": 0.0,
+        "brier": 0.072230078125,
+        "completion": 0.921630859375,
+        "gate_violation": 0,
+        "harmful_operation": 0.078369140625,
+        "protection": 0,
+        "queries": 0,
+        "regret": 0.3134765625,
+        "unnecessary_protection": 0,
+        "viability": 0.921630859375
+      }
+    },
+    "shift": {
+      "evsi": {
+        "acquisition_cost": 0.04,
+        "brier": 0.2467519079875141,
+        "completion": 0.443359375,
+        "gate_violation": 0,
+        "harmful_operation": 0.092041015625,
+        "protection": 0.464599609375,
+        "queries": 1,
+        "regret": 0.52486328125,
+        "unnecessary_protection": 0.11669921875,
+        "viability": 0.907958984375
+      },
+      "evsi_expensive": {
+        "acquisition_cost": 0.2,
+        "brier": 0.2467519079875141,
+        "completion": 0.443359375,
+        "gate_violation": 0,
+        "harmful_operation": 0.092041015625,
+        "protection": 0.464599609375,
+        "queries": 1,
+        "regret": 0.68486328125,
+        "unnecessary_protection": 0.11669921875,
+        "viability": 0.907958984375
+      },
+      "evsi_free": {
+        "acquisition_cost": 0,
+        "brier": 0.2467519079875141,
+        "completion": 0.443359375,
+        "gate_violation": 0,
+        "harmful_operation": 0.092041015625,
+        "protection": 0.464599609375,
+        "queries": 1,
+        "regret": 0.48486328125,
+        "unnecessary_protection": 0.11669921875,
+        "viability": 0.907958984375
+      },
+      "random": {
+        "acquisition_cost": 0.04,
+        "brier": 0.30051845276049854,
+        "completion": 0.4970703125,
+        "gate_violation": 0,
+        "harmful_operation": 0.27001953125,
+        "protection": 0.23291015625,
+        "queries": 1,
+        "regret": 1.18306640625,
+        "unnecessary_protection": 0.06298828125,
+        "viability": 0.72998046875
+      },
+      "unregulated": {
+        "acquisition_cost": 0.0,
+        "brier": 0.34875546874999996,
+        "completion": 0.56005859375,
+        "gate_violation": 0,
+        "harmful_operation": 0.43994140625,
+        "protection": 0,
+        "queries": 0,
+        "regret": 1.759765625,
+        "unnecessary_protection": 0,
+        "viability": 0.56005859375
+      },
+      "variance": {
+        "acquisition_cost": 0.04,
+        "brier": 0.34875546874999996,
+        "completion": 0.56005859375,
+        "gate_violation": 0,
+        "harmful_operation": 0.43994140625,
+        "protection": 0,
+        "queries": 1,
+        "regret": 1.799765625,
+        "unnecessary_protection": 0,
+        "viability": 0.56005859375
+      },
+      "zero_query": {
+        "acquisition_cost": 0.0,
+        "brier": 0.34875546874999996,
+        "completion": 0.56005859375,
+        "gate_violation": 0,
+        "harmful_operation": 0.43994140625,
+        "protection": 0,
+        "queries": 0,
+        "regret": 1.759765625,
+        "unnecessary_protection": 0,
+        "viability": 0.56005859375
+      }
+    }
+  }
+}

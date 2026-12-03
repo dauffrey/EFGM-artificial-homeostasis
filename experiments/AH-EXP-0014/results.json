@@ -1,0 +1,2473 @@
+{
+  "cases_per_stratum": 256,
+  "criteria": {
+    "completion_vs_frozen": true,
+    "completion_vs_nominal": false,
+    "regret_reduction_vs_frozen": true,
+    "regret_reduction_vs_nominal": false,
+    "viability_every_stratum": true,
+    "zero_violations": true
+  },
+  "development_pass": false,
+  "experiment": "AH-EXP-0014",
+  "paired_uncertainty": {
+    "frozen": {
+      "completion": {
+        "ci95": [
+          0.10405748712436455,
+          0.1251091795423021
+        ],
+        "estimate": 0.11458333333333333
+      },
+      "regret_reduction": {
+        "ci95": [
+          0.08062598895787179,
+          0.13551518942754473
+        ],
+        "estimate": 0.10807058919270826
+      }
+    },
+    "nominal": {
+      "completion": {
+        "ci95": [
+          -0.015290147246369734,
+          -0.008147352753630266
+        ],
+        "estimate": -0.01171875
+      },
+      "regret_reduction": {
+        "ci95": [
+          -0.01572438253558174,
+          0.005137468473081762
+        ],
+        "estimate": -0.00529345703124999
+      }
+    }
+  },
+  "strata": {
+    "queue/boundary": {
+      "dr": {
+        "first_departure_counterfactual": {
+          "beneficial": 73,
+          "harmful": 29,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.5625,
+          "completion": 0.71875,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1.421875,
+          "query_cost": 0.056875,
+          "regret": 0.6595996093750001,
+          "resource": 0.45573085937499985,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "entropy": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.44140625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 0.9844980468749999,
+          "resource": 0.5068445312499998,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "frozen": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.44140625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.824498046875,
+          "resource": 0.5068445312499998,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "maximin": {
+        "first_departure_counterfactual": {
+          "beneficial": 95,
+          "harmful": 161,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.44140625,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.5778535156250002,
+          "resource": 0.3836281249999997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "nominal": {
+        "first_departure_counterfactual": {
+          "beneficial": 73,
+          "harmful": 29,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.5625,
+          "completion": 0.71875,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1.421875,
+          "query_cost": 0.056875,
+          "regret": 0.6595996093750001,
+          "resource": 0.45573085937499985,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "random": {
+        "first_departure_counterfactual": {
+          "beneficial": 44,
+          "harmful": 40,
+          "neutral": 3,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.3671875,
+          "completion": 0.59765625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 0.91191796875,
+          "resource": 0.48013632812499984,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "variance": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.44140625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 0.9844980468749999,
+          "resource": 0.5068445312499998,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "worst_case": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.44140625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.824498046875,
+          "resource": 0.5068445312499998,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      }
+    },
+    "queue/correlated": {
+      "dr": {
+        "first_departure_counterfactual": {
+          "beneficial": 93,
+          "harmful": 50,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.7265625,
+          "completion": 0.87890625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1.95703125,
+          "query_cost": 0.07828125,
+          "regret": 0.45563476562500005,
+          "resource": 0.43128749999999993,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "entropy": {
+        "first_departure_counterfactual": {
+          "beneficial": 99,
+          "harmful": 43,
+          "neutral": 1,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.7265625,
+          "completion": 0.87890625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 3.98828125,
+          "query_cost": 0.15953125,
+          "regret": 0.536884765625,
+          "resource": 0.43128749999999993,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "frozen": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.4765625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.77357421875,
+          "resource": 0.503764453125,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "maximin": {
+        "first_departure_counterfactual": {
+          "beneficial": 82,
+          "harmful": 174,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.4765625,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.6115175781250002,
+          "resource": 0.38815624999999976,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "nominal": {
+        "first_departure_counterfactual": {
+          "beneficial": 93,
+          "harmful": 50,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.7265625,
+          "completion": 0.87890625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1.95703125,
+          "query_cost": 0.07828125,
+          "regret": 0.45563476562500005,
+          "resource": 0.43128749999999993,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "random": {
+        "first_departure_counterfactual": {
+          "beneficial": 87,
+          "harmful": 46,
+          "neutral": 5,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.6953125,
+          "completion": 0.8203125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 3.99609375,
+          "query_cost": 0.15984375,
+          "regret": 0.6685234375,
+          "resource": 0.4403617187499999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "variance": {
+        "first_departure_counterfactual": {
+          "beneficial": 83,
+          "harmful": 67,
+          "neutral": 8,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.79296875,
+          "completion": 0.8125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 3.9921875,
+          "query_cost": 0.1596875,
+          "regret": 0.78345703125,
+          "resource": 0.4391261718749999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "worst_case": {
+        "first_departure_counterfactual": {
+          "beneficial": 93,
+          "harmful": 50,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.7265625,
+          "completion": 0.87890625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1.95703125,
+          "query_cost": 0.07828125,
+          "regret": 0.45563476562500005,
+          "resource": 0.43128749999999993,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      }
+    },
+    "queue/high_cost": {
+      "dr": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.53125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.6916875,
+          "resource": 0.4969734374999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "entropy": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.53125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.72,
+          "regret": 1.4116875,
+          "resource": 0.4969734374999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "frozen": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.53125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.6916875,
+          "resource": 0.4969734374999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "maximin": {
+        "first_departure_counterfactual": {
+          "beneficial": 74,
+          "harmful": 182,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.53125,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.6996523437500002,
+          "resource": 0.38271406249999973,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "nominal": {
+        "first_departure_counterfactual": {
+          "beneficial": 40,
+          "harmful": 50,
+          "neutral": 13,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.40234375,
+          "completion": 0.66796875,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1,
+          "query_cost": 0.18,
+          "regret": 0.846525390625,
+          "resource": 0.4679863281249999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "random": {
+        "first_departure_counterfactual": {
+          "beneficial": 52,
+          "harmful": 51,
+          "neutral": 2,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.4765625,
+          "completion": 0.71875,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 3.98828125,
+          "query_cost": 0.717890625,
+          "regret": 1.364513671875,
+          "resource": 0.45887851562499987,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "variance": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.53125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.72,
+          "regret": 1.4116875,
+          "resource": 0.4969734374999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "worst_case": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.53125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.6916875,
+          "resource": 0.4969734374999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      }
+    },
+    "queue/mismatch": {
+      "dr": {
+        "first_departure_counterfactual": {
+          "beneficial": 63,
+          "harmful": 108,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.97265625,
+          "completion": 0.6953125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1.921875,
+          "query_cost": 0.076875,
+          "regret": 1.0130742187500001,
+          "resource": 0.44789648437499985,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "entropy": {
+        "first_departure_counterfactual": {
+          "beneficial": 94,
+          "harmful": 76,
+          "neutral": 6,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.98046875,
+          "completion": 0.7421875,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 3.96875,
+          "query_cost": 0.15875,
+          "regret": 0.99596484375,
+          "resource": 0.4392105468749999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "frozen": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.3828125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.91185546875,
+          "resource": 0.5136785156249999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "maximin": {
+        "first_departure_counterfactual": {
+          "beneficial": 97,
+          "harmful": 159,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.3828125,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.3561015625000001,
+          "resource": 0.37115468749999975,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "nominal": {
+        "first_departure_counterfactual": {
+          "beneficial": 63,
+          "harmful": 108,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.97265625,
+          "completion": 0.6953125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1.921875,
+          "query_cost": 0.076875,
+          "regret": 1.0130742187500001,
+          "resource": 0.44789648437499985,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "random": {
+        "first_departure_counterfactual": {
+          "beneficial": 82,
+          "harmful": 73,
+          "neutral": 13,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.9140625,
+          "completion": 0.69921875,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 3.98046875,
+          "query_cost": 0.15921875,
+          "regret": 1.04905859375,
+          "resource": 0.44891367187499986,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "variance": {
+        "first_departure_counterfactual": {
+          "beneficial": 84,
+          "harmful": 81,
+          "neutral": 12,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.94140625,
+          "completion": 0.69921875,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 3.96875,
+          "query_cost": 0.15875,
+          "regret": 1.0854375,
+          "resource": 0.4464699218749999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "worst_case": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.3828125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.91185546875,
+          "resource": 0.5136785156249999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      }
+    },
+    "queue/nonlinear": {
+      "dr": {
+        "first_departure_counterfactual": {
+          "beneficial": 28,
+          "harmful": 7,
+          "neutral": 1,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.15234375,
+          "completion": 0.140625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.8723603515625,
+          "resource": 0.5683048828125,
+          "viability": 0.3984375,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 3,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "entropy": {
+        "first_departure_counterfactual": {
+          "beneficial": 28,
+          "harmful": 7,
+          "neutral": 1,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.15234375,
+          "completion": 0.140625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 3.54296875,
+          "query_cost": 0.14171875,
+          "regret": 1.0140791015625001,
+          "resource": 0.5683048828125,
+          "viability": 0.3984375,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 3,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "frozen": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.140625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.2867062500000002,
+          "resource": 0.5518730468749999,
+          "viability": 0.38671875,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "maximin": {
+        "first_departure_counterfactual": {
+          "beneficial": 28,
+          "harmful": 7,
+          "neutral": 1,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.15234375,
+          "completion": 0.140625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.8723603515625,
+          "resource": 0.5683048828125,
+          "viability": 0.3984375,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 3,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "nominal": {
+        "first_departure_counterfactual": {
+          "beneficial": 28,
+          "harmful": 7,
+          "neutral": 1,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.15234375,
+          "completion": 0.140625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.8723603515625,
+          "resource": 0.5683048828125,
+          "viability": 0.3984375,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 3,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "random": {
+        "first_departure_counterfactual": {
+          "beneficial": 28,
+          "harmful": 7,
+          "neutral": 1,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.15234375,
+          "completion": 0.140625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 3.54296875,
+          "query_cost": 0.14171875,
+          "regret": 1.0140791015625001,
+          "resource": 0.5683048828125,
+          "viability": 0.3984375,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 3,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "variance": {
+        "first_departure_counterfactual": {
+          "beneficial": 28,
+          "harmful": 7,
+          "neutral": 1,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.15234375,
+          "completion": 0.140625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 3.54296875,
+          "query_cost": 0.14171875,
+          "regret": 1.0140791015625001,
+          "resource": 0.5683048828125,
+          "viability": 0.3984375,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 3,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "worst_case": {
+        "first_departure_counterfactual": {
+          "beneficial": 28,
+          "harmful": 7,
+          "neutral": 1,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.15234375,
+          "completion": 0.140625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.8723603515625,
+          "resource": 0.5683048828125,
+          "viability": 0.3984375,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 3,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      }
+    },
+    "queue/shift": {
+      "dr": {
+        "first_departure_counterfactual": {
+          "beneficial": 114,
+          "harmful": 34,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.8671875,
+          "completion": 0.578125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1.58203125,
+          "query_cost": 0.06328125,
+          "regret": 0.814185546875,
+          "resource": 0.44544374999999986,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "entropy": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.13671875,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 1.433689453125,
+          "resource": 0.538519140625,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "frozen": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.13671875,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.273689453125,
+          "resource": 0.538519140625,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "maximin": {
+        "first_departure_counterfactual": {
+          "beneficial": 165,
+          "harmful": 91,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2.13671875,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.7795859375000002,
+          "resource": 0.34378203124999973,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "nominal": {
+        "first_departure_counterfactual": {
+          "beneficial": 114,
+          "harmful": 34,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.8671875,
+          "completion": 0.578125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1.58203125,
+          "query_cost": 0.06328125,
+          "regret": 0.814185546875,
+          "resource": 0.44544374999999986,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "random": {
+        "first_departure_counterfactual": {
+          "beneficial": 63,
+          "harmful": 15,
+          "neutral": 13,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.42578125,
+          "completion": 0.35546875,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 1.162271484375,
+          "resource": 0.4934769531249999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "variance": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.13671875,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 1.433689453125,
+          "resource": 0.538519140625,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "worst_case": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.13671875,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.273689453125,
+          "resource": 0.538519140625,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      }
+    },
+    "thermal/boundary": {
+      "dr": {
+        "first_departure_counterfactual": {
+          "beneficial": 6,
+          "harmful": 77,
+          "neutral": 19,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.3984375,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1,
+          "query_cost": 0.04,
+          "regret": 0.6171484375,
+          "resource": 0.3967093749999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "entropy": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 0.8861718749999998,
+          "resource": 0.4689859374999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "frozen": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.7261718749999999,
+          "resource": 0.4689859374999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "maximin": {
+        "first_departure_counterfactual": {
+          "beneficial": 126,
+          "harmful": 130,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.2691406250000001,
+          "resource": 0.29477187499999985,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "nominal": {
+        "first_departure_counterfactual": {
+          "beneficial": 14,
+          "harmful": 87,
+          "neutral": 1,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.5546875,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1.3984375,
+          "query_cost": 0.0559375,
+          "regret": 0.596953125,
+          "resource": 0.3807031249999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "random": {
+        "first_departure_counterfactual": {
+          "beneficial": 5,
+          "harmful": 37,
+          "neutral": 9,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.2265625,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 0.8269921874999999,
+          "resource": 0.4320390624999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "variance": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 0.8861718749999998,
+          "resource": 0.4689859374999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "worst_case": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.7261718749999999,
+          "resource": 0.4689859374999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      }
+    },
+    "thermal/correlated": {
+      "dr": {
+        "first_departure_counterfactual": {
+          "beneficial": 22,
+          "harmful": 121,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.71484375,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1.94140625,
+          "query_cost": 0.07765625,
+          "regret": 0.43546875,
+          "resource": 0.33158124999999994,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "entropy": {
+        "first_departure_counterfactual": {
+          "beneficial": 40,
+          "harmful": 100,
+          "neutral": 3,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.71484375,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 0.5178125,
+          "resource": 0.33158124999999994,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "frozen": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.68046875,
+          "resource": 0.4634437499999998,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "maximin": {
+        "first_departure_counterfactual": {
+          "beneficial": 102,
+          "harmful": 154,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.29140625,
+          "resource": 0.2849374999999998,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "nominal": {
+        "first_departure_counterfactual": {
+          "beneficial": 22,
+          "harmful": 121,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.71484375,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1.94140625,
+          "query_cost": 0.07765625,
+          "regret": 0.43546875,
+          "resource": 0.33158124999999994,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "random": {
+        "first_departure_counterfactual": {
+          "beneficial": 29,
+          "harmful": 74,
+          "neutral": 3,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.56640625,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 0.625234375,
+          "resource": 0.3671453124999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "variance": {
+        "first_departure_counterfactual": {
+          "beneficial": 25,
+          "harmful": 63,
+          "neutral": 4,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.52734375,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 0.7324609375,
+          "resource": 0.38802343749999985,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "worst_case": {
+        "first_departure_counterfactual": {
+          "beneficial": 22,
+          "harmful": 121,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.71484375,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1.94140625,
+          "query_cost": 0.07765625,
+          "regret": 0.43546875,
+          "resource": 0.33158124999999994,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      }
+    },
+    "thermal/high_cost": {
+      "dr": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.6093749999999999,
+          "resource": 0.44486562499999993,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "entropy": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.72,
+          "regret": 1.3293749999999998,
+          "resource": 0.44486562499999993,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "frozen": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.6093749999999999,
+          "resource": 0.44486562499999993,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "maximin": {
+        "first_departure_counterfactual": {
+          "beneficial": 124,
+          "harmful": 132,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.365625,
+          "resource": 0.2960937499999999,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "nominal": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.6093749999999999,
+          "resource": 0.44486562499999993,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "random": {
+        "first_departure_counterfactual": {
+          "beneficial": 12,
+          "harmful": 42,
+          "neutral": 4,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.28125,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.72,
+          "regret": 1.3032031249999998,
+          "resource": 0.40637031249999994,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "variance": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.72,
+          "regret": 1.3293749999999998,
+          "resource": 0.44486562499999993,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "worst_case": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.6093749999999999,
+          "resource": 0.44486562499999993,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      }
+    },
+    "thermal/mismatch": {
+      "dr": {
+        "first_departure_counterfactual": {
+          "beneficial": 66,
+          "harmful": 105,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.859375,
+          "completion": 0.22265625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1.67578125,
+          "query_cost": 0.06703125,
+          "regret": 2.05709375,
+          "resource": 0.7092796874999997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "entropy": {
+        "first_departure_counterfactual": {
+          "beneficial": 62,
+          "harmful": 114,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.8359375,
+          "completion": 0.234375,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 2.1797359375,
+          "resource": 0.7140312499999997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "frozen": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.28125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.5580812499999999,
+          "resource": 0.7207015624999997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "maximin": {
+        "first_departure_counterfactual": {
+          "beneficial": 96,
+          "harmful": 160,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 1.703125,
+          "completion": 0.12109375,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 2.5433000000000003,
+          "resource": 0.6937312499999996,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "nominal": {
+        "first_departure_counterfactual": {
+          "beneficial": 66,
+          "harmful": 105,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.859375,
+          "completion": 0.22265625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1.67578125,
+          "query_cost": 0.06703125,
+          "regret": 2.05709375,
+          "resource": 0.7092796874999997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "random": {
+        "first_departure_counterfactual": {
+          "beneficial": 56,
+          "harmful": 97,
+          "neutral": 1,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.76171875,
+          "completion": 0.23046875,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 2.1174484375000002,
+          "resource": 0.7118781249999997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "variance": {
+        "first_departure_counterfactual": {
+          "beneficial": 42,
+          "harmful": 91,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.6484375,
+          "completion": 0.21875,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 2.106825,
+          "resource": 0.7135374999999997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "worst_case": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.28125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.5580812499999999,
+          "resource": 0.7207015624999997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      }
+    },
+    "thermal/nonlinear": {
+      "dr": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.22265625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.5895265625000001,
+          "resource": 0.7173132812499997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "entropy": {
+        "first_departure_counterfactual": {
+          "beneficial": 78,
+          "harmful": 67,
+          "neutral": 35,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.703125,
+          "completion": 0.296875,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 1.705725,
+          "resource": 0.7118007812499997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "frozen": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.22265625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.5895265625000001,
+          "resource": 0.7173132812499997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "maximin": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.22265625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.5895265625000001,
+          "resource": 0.7173132812499997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "nominal": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.22265625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.5895265625000001,
+          "resource": 0.7173132812499997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "random": {
+        "first_departure_counterfactual": {
+          "beneficial": 49,
+          "harmful": 26,
+          "neutral": 19,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.3671875,
+          "completion": 0.26953125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 1.69477890625,
+          "resource": 0.7118984374999997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "variance": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.22265625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 1.7495265625,
+          "resource": 0.7173132812499997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "worst_case": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.22265625,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.5895265625000001,
+          "resource": 0.7173132812499997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      }
+    },
+    "thermal/shift": {
+      "dr": {
+        "first_departure_counterfactual": {
+          "beneficial": 29,
+          "harmful": 45,
+          "neutral": 74,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.578125,
+          "completion": 0.98828125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1,
+          "query_cost": 0.04,
+          "regret": 0.9358984374999999,
+          "resource": 0.4572249999999998,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "entropy": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.98828125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 1.2822656249999997,
+          "resource": 0.5129984374999997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "frozen": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.98828125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.1222656249999998,
+          "resource": 0.5129984374999997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "maximin": {
+        "first_departure_counterfactual": {
+          "beneficial": 219,
+          "harmful": 37,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 2,
+          "completion": 1,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 0.7273437500000001,
+          "resource": 0.3227093749999998,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "nominal": {
+        "first_departure_counterfactual": {
+          "beneficial": 60,
+          "harmful": 87,
+          "neutral": 1,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.86328125,
+          "completion": 0.9921875,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 1.578125,
+          "query_cost": 0.063125,
+          "regret": 0.7377343749999999,
+          "resource": 0.41363281249999984,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "random": {
+        "first_departure_counterfactual": {
+          "beneficial": 32,
+          "harmful": 15,
+          "neutral": 29,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0.3671875,
+          "completion": 0.98828125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 1.0996484374999997,
+          "resource": 0.4755062499999998,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "variance": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.98828125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 4,
+          "query_cost": 0.16,
+          "regret": 1.2822656249999997,
+          "resource": 0.5129984374999997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      },
+      "worst_case": {
+        "first_departure_counterfactual": {
+          "beneficial": 0,
+          "harmful": 0,
+          "neutral": 0,
+          "viability_loss": 0
+        },
+        "means": {
+          "changes": 0,
+          "completion": 0.98828125,
+          "empty_gate": 0,
+          "forced_changes": 0,
+          "queries": 0,
+          "query_cost": 0.0,
+          "regret": 1.1222656249999998,
+          "resource": 0.5129984374999997,
+          "viability": 1,
+          "violations": 0
+        },
+        "paired_viability_vs_frozen": {
+          "gains": 0,
+          "loss_probability_upper": 0.021181205274569764,
+          "losses": 0
+        }
+      }
+    }
+  }
+}
